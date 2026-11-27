@@ -1,4 +1,0 @@
-C:/Regu/sisb-kop/mobile/android/app/.cxx/Debug/8z4t4w2h/x86/CMakeFiles/_CMakeLTOTest-CXX/bin/CMakeFiles/foo.dir
-C:/Regu/sisb-kop/mobile/android/app/.cxx/Debug/8z4t4w2h/x86/CMakeFiles/_CMakeLTOTest-CXX/bin/CMakeFiles/boo.dir
-C:/Regu/sisb-kop/mobile/android/app/.cxx/Debug/8z4t4w2h/x86/CMakeFiles/_CMakeLTOTest-CXX/bin/CMakeFiles/edit_cache.dir
-C:/Regu/sisb-kop/mobile/android/app/.cxx/Debug/8z4t4w2h/x86/CMakeFiles/_CMakeLTOTest-CXX/bin/CMakeFiles/rebuild_cache.dir
